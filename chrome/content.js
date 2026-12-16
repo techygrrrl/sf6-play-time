@@ -1,4 +1,4 @@
-const init = () => {
+const initSF6PlayTimeChrome = () => {
   console.log('🎮 initializing sf6-play-time')
 
   const colours = new Map()
@@ -112,7 +112,7 @@ const init = () => {
 }
 
 try {
-  init()
+  initSF6PlayTimeChrome()
 } catch (e) {
   console.error('sf6-play-time error', e)
 }
